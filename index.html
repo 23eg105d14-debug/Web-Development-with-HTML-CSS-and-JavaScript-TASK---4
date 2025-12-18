@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Web development concepts and real-time mini project ideas">
+    <title>Home | Web Development</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="nav">
+        <div class="logo">Web Dev Learning</div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="tasks.html">Tasks</a></li>
+            <li><a href="api.html">API</a></li>
+        </ul>
+        <button id="theme-toggle" class="btn-secondary">Dark Mode</button>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="hero card fade-in">
+        <h1>Welcome to Web Development</h1>
+        <p>Learn core technologies and explore real-time project ideas used in industry.</p>
+    </section>
+
+    <section class="card fade-in delay-1">
+        <h2>Core Web Technologies</h2>
+
+        <div class="info-buttons">
+            <button class="btn-primary" onclick="showInfo('html')">HTML</button>
+            <button class="btn-primary" onclick="showInfo('css')">CSS</button>
+            <button class="btn-primary" onclick="showInfo('js')">JavaScript</button>
+            <button class="btn-primary" onclick="showInfo('projects')">Real-Time Mini Projects</button>
+        </div>
+
+        <pre id="infoBox" class="info-box"></pre>
+    </section>
+
+    <section class="grid-section card fade-in delay-2">
+        <h2>Real-Time Mini Project Ideas</h2>
+        <div class="grid-box">
+            <div class="grid-item">Online Quiz System</div>
+            <div class="grid-item">Task / To-Do Manager</div>
+            <div class="grid-item">Weather Forecast App</div>
+            <div class="grid-item">Expense Tracker</div>
+            <div class="grid-item">Portfolio Website</div>
+            <div class="grid-item">Blog Management System</div>
+            <div class="grid-item">E-Commerce Product Page</div>
+            <div class="grid-item">API-Based Dashboard</div>
+        </div>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
